@@ -161,7 +161,7 @@
     <tr align="center">
       <td colspan="2">
         <br/>
-        <img src="https://streak-stats.demolab.com/?user=buzin8&background=080B10&border=00E5FF33&stroke=00E5FF&ring=00E5FF&fire=00FFC6&currStreakNum=00E5FF&currStreakLabel=00E5FF&sideNums=00E5FF&sideLabels=9AA8B7&dates=9AA8B7" alt="GitHub streak stats" width="880" />
+        <img src="./github-stats.svg" alt="GitHub streak stats" width="880" />
       </td>
     </tr>
   </table>
