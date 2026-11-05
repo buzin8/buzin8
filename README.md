@@ -67,8 +67,8 @@
 
 ```text
 ┌──────────────────────────────────────────────────────────────────────────────┐
-│ INFORMATION SYSTEMS INTERN — HALDIA PETROCHEMICALS LIMITED, KOLKATA         │
-│ Duration: July 2025 – August 2025                                           │
+│ INFORMATION SYSTEMS INTERN — HALDIA PETROCHEMICALS LIMITED, KOLKATA          |
+│ Duration: July 2025 – August 2025                                            |
 └──────────────────────────────────────────────────────────────────────────────┘
 ```
 
