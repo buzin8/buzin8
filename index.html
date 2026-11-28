@@ -1671,6 +1671,101 @@
         transition-duration: 0.01ms !important;
       }
     }
+  
+    /* ============ 02 // EXPERIENCE BODY & REPORT SHOWCASE ============ */
+    .exp-body-layout {
+      display: grid;
+      grid-template-columns: 340px 1fr;
+      gap: 22px;
+      align-items: start;
+      margin-top: 22px;
+    }
+
+    .exp-report-card {
+      position: relative;
+      background: rgba(14, 6, 32, 0.72);
+      border: 1px solid rgba(0, 229, 255, 0.34);
+      border-radius: var(--radius-md);
+      padding: 12px;
+      overflow: hidden;
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.45);
+      transition: transform 0.28s ease, border-color 0.28s ease, box-shadow 0.28s ease;
+    }
+
+    .exp-report-card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(0, 255, 198, 0.6);
+      box-shadow: 0 12px 36px rgba(0, 229, 255, 0.25);
+    }
+
+    .exp-report-frame {
+      position: relative;
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+    }
+
+    .exp-report-img {
+      width: 100%;
+      height: auto;
+      display: block;
+      transition: transform 0.4s ease;
+    }
+
+    .exp-report-card:hover .exp-report-img {
+      transform: scale(1.03);
+    }
+
+    .exp-report-tag {
+      position: absolute;
+      bottom: 8px;
+      left: 8px;
+      right: 8px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 10px;
+      border-radius: 6px;
+      background: rgba(8, 3, 22, 0.90);
+      border: 1px solid rgba(0, 229, 255, 0.35);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      font-weight: 700;
+      color: var(--cyan-core);
+      letter-spacing: 0.06em;
+    }
+
+    .exp-report-caption {
+      margin-top: 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .exp-report-caption strong {
+      font-family: var(--font-heading);
+      font-size: 13.5px;
+      color: #FFFFFF;
+      letter-spacing: 0.02em;
+    }
+
+    .exp-report-caption span {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--cyan-mint);
+    }
+
+    @media (max-width: 960px) {
+      .exp-body-layout {
+        grid-template-columns: 1fr;
+      }
+      .exp-report-card {
+        max-width: 400px;
+      }
+    }
+
   </style>
 </head>
 <body>
@@ -1893,22 +1988,38 @@
           <span class="exp-date">July 2025 – August 2025</span>
         </div>
 
-        <div class="exp-grid">
-          <div class="exp-item">
-            <h4>01 // Networking Fundamentals</h4>
-            <p>Studied enterprise computer networking concepts including IPv4 addressing, routing, switching, DNS, and DHCP configuration across organizational infrastructure.</p>
+        <div class="exp-body-layout">
+          <div class="exp-report-card">
+            <div class="exp-report-frame">
+              <img src="assets/hpl-project-report.png" alt="Haldia Petrochemicals Limited — Network Infrastructure Project Report" class="exp-report-img" />
+              <div class="exp-report-tag">
+                <span class="pulse-dot"></span>
+                <span>VERIFIED PROJECT REPORT // HPL-IS-2025</span>
+              </div>
+            </div>
+            <div class="exp-report-caption">
+              <strong>HPL Network Infrastructure</strong>
+              <span>Concepts &amp; Implementation Report · Haldia Petrochemicals Limited</span>
+            </div>
           </div>
-          <div class="exp-item">
-            <h4>02 // Troubleshooting &amp; IT Support</h4>
-            <p>Assisted with network troubleshooting and IT support workflows, diagnosing connectivity issues and documenting user-facing support tickets accurately.</p>
-          </div>
-          <div class="exp-item">
-            <h4>03 // Cybersecurity Exposure</h4>
-            <p>Gained hands-on exposure to cybersecurity fundamentals, baseline vulnerability assessment practices, and enterprise security procedures.</p>
-          </div>
-          <div class="exp-item">
-            <h4>04 // Documentation &amp; Reporting</h4>
-            <p>Prepared structured technical documentation and collaborated with Information Systems engineers to resolve daily network operations requirements.</p>
+
+          <div class="exp-grid">
+            <div class="exp-item">
+              <h4>01 // Networking Fundamentals</h4>
+              <p>Studied enterprise computer networking concepts including IPv4 addressing, routing, switching, DNS, and DHCP configuration across organizational infrastructure.</p>
+            </div>
+            <div class="exp-item">
+              <h4>02 // Troubleshooting &amp; IT Support</h4>
+              <p>Assisted with network troubleshooting and IT support workflows, diagnosing connectivity issues and documenting user-facing support tickets accurately.</p>
+            </div>
+            <div class="exp-item">
+              <h4>03 // Cybersecurity Exposure</h4>
+              <p>Gained hands-on exposure to cybersecurity fundamentals, baseline vulnerability assessment practices, and enterprise security procedures.</p>
+            </div>
+            <div class="exp-item">
+              <h4>04 // Documentation &amp; Reporting</h4>
+              <p>Prepared structured technical documentation and collaborated with Information Systems engineers to resolve daily network operations requirements.</p>
+            </div>
           </div>
         </div>
       </article>
