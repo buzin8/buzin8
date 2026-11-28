@@ -82,31 +82,10 @@
   <img src="./experience.svg" alt="Work Experience — Information Systems Intern at Haldia Petrochemicals Limited" width="100%" />
 </p>
 
-<table align="center" width="100%">
-  <tr>
-    <td width="38%" valign="middle" align="center">
-      <a href="./assets/hpl-project-report.png">
-        <img src="./assets/hpl-project-report.png" alt="Haldia Petrochemicals Limited — Network Infrastructure Project Report Cover" width="100%" style="border-radius: 8px; border: 1px solid #00E5FF;" />
-      </a>
-      <br/>
-      <sub>📄 <b>Official Project Report:</b> <i>HPL Network Infrastructure — Concepts &amp; Implementation</i></sub>
-    </td>
-    <td width="62%" valign="top">
-      <h4>🏢 Information Systems Intern — Haldia Petrochemicals Limited</h4>
-      <p><b>Location:</b> Kolkata &amp; Haldia, West Bengal · <b>Duration:</b> July 2025 – August 2025</p>
-      <p>Completed an enterprise information systems internship with hands-on exposure to petrochemical manufacturing IT infrastructure, industrial local area networking, and corporate network operations.</p>
-      <ul>
-        <li><b>🌐 Networking Fundamentals:</b> Studied enterprise networking architecture including IPv4 subnetting, routing, switching hierarchies, DNS, and DHCP configuration.</li>
-        <li><b>🛠️ Network Troubleshooting &amp; IT Support:</b> Assisted with day-to-day network troubleshooting and IT support workflows, diagnosing connectivity issues and documenting support tickets.</li>
-        <li><b>🛡️ Cybersecurity Exposure:</b> Gained practical exposure to cybersecurity concepts, baseline vulnerability assessment practices, and enterprise security policies.</li>
-        <li><b>📑 Documentation &amp; Reporting:</b> Authored the official technical project report on <i>HPL Network Infrastructure</i> documenting topology, hardware, and operational safeguards.</li>
-      </ul>
-      <p>
-        <code>IPv4 Addressing</code> · <code>Routing &amp; Switching</code> · <code>DNS &amp; DHCP</code> · <code>Vulnerability Assessment Basics</code> · <code>IT Support</code>
-      </p>
-    </td>
-  </tr>
-</table>
+- **Networking Fundamentals:** Studied enterprise networking architecture including IPv4 addressing, routing, switching, DNS, and DHCP configuration.
+- **Network Troubleshooting & IT Support:** Assisted with day-to-day network troubleshooting and IT support, diagnosing connectivity issues and documenting user-facing support tickets.
+- **Cybersecurity Exposure:** Gained practical exposure to cybersecurity concepts, baseline vulnerability assessment practices, and enterprise security procedures.
+- **Documentation & Reporting:** Prepared structured technical reports and collaborated with the Information Systems team to resolve operational requirements.
 
 ---
 
