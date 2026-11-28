@@ -50,11 +50,19 @@
     <filter id="txtShadow" x="-8%" y="-25%" width="116%" height="150%">
       <feDropShadow dx="0" dy="1.8" stdDeviation="2.4" flood-color="#02010A" flood-opacity="0.96"/>
     </filter>
-    <linearGradient id="nameCyan" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0066FF"/>
-      <stop offset="32%" stop-color="#00A6FF"/>
-      <stop offset="72%" stop-color="#00E5FF"/>
-      <stop offset="100%" stop-color="#00FFC6"/>
+    <linearGradient id="nameCyan" x1="0%" y1="0%" x2="100%" y2="25%">
+      <stop offset="0%" stop-color="#FF2A9D">
+        <animate attributeName="stop-color" values="#FF2A9D;#A855F7;#00B8FF;#00E5FF;#00FFC6;#FF2A9D" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="33%" stop-color="#A855F7">
+        <animate attributeName="stop-color" values="#A855F7;#00B8FF;#00E5FF;#00FFC6;#FF2A9D;#A855F7" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="67%" stop-color="#00B8FF">
+        <animate attributeName="stop-color" values="#00B8FF;#00E5FF;#00FFC6;#FF2A9D;#A855F7;#00B8FF" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#00FFC6">
+        <animate attributeName="stop-color" values="#00FFC6;#FF2A9D;#A855F7;#00B8FF;#00E5FF;#00FFC6" dur="8s" repeatCount="indefinite"/>
+      </stop>
     </linearGradient>
     <linearGradient id="leftScrim" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#140730" stop-opacity="0.34"/>
