@@ -27,19 +27,10 @@
     />
   </a>
   &nbsp;
-  <a href="https://github.com/buzin8">
-    <img
-      src="./github-button.svg"
-      alt="GitHub Profile — buzin8"
-      width="200"
-      height="46"
-    />
-  </a>
-  &nbsp;
-  <a href="mailto:anubhabmukherjee87@gmail.com">
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=anubhabmukherjee87@gmail.com">
     <img
       src="./email-button.svg"
-      alt="Email Direct — anubhabmukherjee87@gmail.com"
+      alt="Email — anubhabmukherjee87@gmail.com"
       width="200"
       height="46"
     />
@@ -182,8 +173,8 @@
 </p>
 
 <p align="center">
-  <a href="mailto:anubhabmukherjee87@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-anubhabmukherjee87%40gmail.com-12072B?style=for-the-badge&logo=gmail&logoColor=00FFC6&labelColor=1D0E44" alt="Email Direct" />
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=anubhabmukherjee87@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-anubhabmukherjee87%40gmail.com-12072B?style=for-the-badge&logo=gmail&logoColor=00FFC6&labelColor=1D0E44" alt="Email" />
   </a>
   <a href="https://portfolio-buzin.vercel.app/">
     <img src="https://img.shields.io/badge/PORTFOLIO-portfolio--buzin.vercel.app-12072B?style=for-the-badge&logo=vercel&logoColor=00E5FF&labelColor=1D0E44" alt="Live Portfolio" />
